@@ -32,6 +32,8 @@ AI 비중이 커서 이후 쌓인 구조를 직접 장악하지 못했습니다.
 
 기준 폴더는 `Source/US/`입니다.
 
+- **초반에 직접 구현한 부분** — 플레이어 · 적 공통 부모, 체력 · 속성, 상태(Gameplay Tag), 입력, 전투, 경험치를 컴포넌트로 나눈 구조입니다
+  - `Agents/USAgent.h` · `Components/USAttributeComponent.h` · `Components/USStateComponent.h` · `Components/USPlayerInputComponent.h` · `Components/USCombatComponent.h` · `Components/USExperienceComponent.h`
 - **편대 · 진형** — 대장 이동 방향 기준 슬롯 오프셋으로 진형을 짜고, 진형이 천천히 따라 돌게 합니다. 격추 · 부활 · 편대 강화를 기록해 두었다가 나중에 스폰되는 부하에도 다시 적용합니다
   - `Components/USSquadComponent.h`
 - **아군 · 적 등록부** — 월드 서브시스템에 스스로 등록 · 해제하게 해서, 가장 가까운 상대를 매 프레임 `GetAllActorsOfClass` 없이 조회합니다
